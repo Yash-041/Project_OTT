@@ -1,0 +1,16 @@
+=============================================
+       MONTHLY EXPENSE REPORT
+       Generated: 2026-05-23
+=============================================
+
+Total Spent      : ₹2520
+Daily Average    : ₹252.00
+Highest Expense  : ₹800 (New T-shirt)
+Top Category     : Shopping
+
+Category Breakdown:
+------------------------------
+  Shopping        : ₹1050
+  Entertainment   : ₹700
+  Food            : ₹600
+  Travel          : ₹170
